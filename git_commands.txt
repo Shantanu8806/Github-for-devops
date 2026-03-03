@@ -1,0 +1,9 @@
+git init
+git add <file_name>
+git add .
+git rm --cached <file_name>
+git status 
+git commit -m "<message>"
+git restore <file_name>
+
+
