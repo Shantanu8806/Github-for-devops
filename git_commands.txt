@@ -34,3 +34,4 @@ git branch
 git branch -m master main 
 git branch
 git push -u production main
+git pull production main
