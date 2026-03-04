@@ -6,4 +6,31 @@ git status
 git commit -m "<message>"
 git restore <file_name>
 
-
+ls ~/.ssh
+clear
+ssh-keygen -t ed25519 -C "kantakshantanu20@gmail.com"
+ls ~/.ssh
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+cat ~/.ssh/id_ed25519
+clear
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+git remote -v
+git remote set-url origin git@github.com:Shantanu8806/Github-for-devops.git
+ssh -T git@github.com
+git remote rename origin production
+git push
+git remote -v
+git status
+git push
+git remote -v
+git branch -m master main 
+git ls-remote --heads production
+git push production --delete master
+git push -u production master
+git branch
+git branch -m master main 
+git branch
+git push -u production main
